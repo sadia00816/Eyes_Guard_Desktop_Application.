@@ -51,7 +51,7 @@ class RegisterPage extends StatelessWidget {
                           ),
                         ],
                       ),
-                      SizedBox(height:25),
+                      SizedBox(height:30),
                       Text('SCREEN WELLNESS, REIMAGINED',
                       style: TextStyle(
                         color: Color.fromARGB(255, 130, 221, 212), 
