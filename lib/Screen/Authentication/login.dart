@@ -55,7 +55,7 @@ class _LoginPageState extends State<LoginPage> {
                           ),
                         ],
                       ),
-                      SizedBox(height:25),
+                      SizedBox(height:20),
                       Text('SCREEN WELLNESS, REIMAGINED',
                       style: TextStyle(
                         color:const Color.fromARGB(255, 130, 221, 212), 
