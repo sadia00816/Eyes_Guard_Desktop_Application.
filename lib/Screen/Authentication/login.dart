@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import '../Routes/app_routes.dart';
-import 'register.dart';
 
 class LoginPage extends StatefulWidget {
  const LoginPage({super.key});
@@ -34,7 +33,7 @@ class _LoginPageState extends State<LoginPage> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Expanded(
-                flex: 40,
+                flex: 50,
                 child:Container(
                   height: 700,
                   padding: EdgeInsets.all(35.0),
@@ -153,7 +152,10 @@ class _LoginPageState extends State<LoginPage> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                      Text('EYE GUARD FOR WINDOWS', style: TextStyle(color: Colors.black87, fontSize:10),),
+                      Text('EYE GUARD FOR WINDOWS',
+                       style: TextStyle(
+                        color: Colors.black87, 
+                        fontSize:10),),
                       SizedBox(height: 50),
                       Text('Welcome back', 
                         style: TextStyle(
@@ -300,7 +302,7 @@ class _LoginPageState extends State<LoginPage> {
                             ],
                           ),
                         ),
-                        SizedBox(height: 40),
+                        SizedBox(height: 60),
                         Text('© 2026 Eye Guard. Designed for healthier screen time', 
                           style: TextStyle(
                             color: Colors.grey, 

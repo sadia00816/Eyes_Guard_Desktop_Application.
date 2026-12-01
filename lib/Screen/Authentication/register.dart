@@ -32,7 +32,7 @@ class RegisterPage extends StatelessWidget {
                 Expanded(
                 flex:50,
                 child:Container( 
-                  height: 800,
+                  height: 720,
                   padding: EdgeInsets.all(35.0),
                   decoration: BoxDecoration(
                     color: Color.fromARGB(255, 9, 67, 94),
@@ -52,14 +52,14 @@ class RegisterPage extends StatelessWidget {
                           ),
                         ],
                       ),
-                      SizedBox(height:30),
+                      SizedBox(height:25),
                       Text('SCREEN WELLNESS, REIMAGINED',
                       style: TextStyle(
                         color: Color.fromARGB(255, 130, 221, 212), 
                         fontSize: 10, 
                         letterSpacing: 1),
                       ),
-                      SizedBox(height: 30),
+                      SizedBox(height: 20),
                       Center(
                         child:SizedBox(width:280, height: 280, 
                           child:Stack(
@@ -109,7 +109,7 @@ class RegisterPage extends StatelessWidget {
                           ),
                         ),
                       ),
-                      SizedBox(height: 30),
+                      SizedBox(height: 50),
                       Text('Your next healthy habit \nstarts right here.',
                       style:TextStyle(
                        color: Colors.white ,
@@ -118,12 +118,12 @@ class RegisterPage extends StatelessWidget {
                        height: 1.5),
                       ),
                           
-                      SizedBox(height: 50),
+                      SizedBox(height: 40),
                           
                       Text('A mindset companion for every study session,\nworkday and late-night idea.', 
                       style: TextStyle(color:Colors.white70, fontSize: 15),),
                           
-                      SizedBox(height: 30),
+                      SizedBox(height: 50),
                       Row(children: [
                         Icon(Icons.lock_outline, color:Colors.white70, size: 16),
                         SizedBox(width: 10),
@@ -146,7 +146,7 @@ class RegisterPage extends StatelessWidget {
                    child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      SizedBox(height: 40),
+                      SizedBox(height: 10),
                       Text(
                         "EYE GUARD FOR WINDOWS",
                         style: TextStyle(
@@ -161,12 +161,12 @@ class RegisterPage extends StatelessWidget {
                           fontWeight: FontWeight.bold,
                         ),
                       ),
-                      SizedBox(height: 10),
+                      //SizedBox(height: 5),
                       Text(
                         "Create your account . Build healthier screen habits.",
                         style: TextStyle(color: Colors.grey),
                       ),
-                      SizedBox(height: 40),
+                      SizedBox(height: 20),
                       Text("Full name"),
                       SizedBox(height: 10),
                       TextField(
@@ -256,7 +256,7 @@ class RegisterPage extends StatelessWidget {
                             ),
                           ),
                         ),
-                      SizedBox(height: 30),
+                      SizedBox(height: 20),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
@@ -282,10 +282,10 @@ class RegisterPage extends StatelessWidget {
                           ),
                         ],
                       ),  
-                      SizedBox(height: 40),
+                      SizedBox(height: 20),
                       Row(
                         children: [
-                          Text('© 2026 Eye Guard. Designed for healthier screen habits.',
+                          Text('    © 2026 Eye Guard. Designed for healthier screen habits.',
                             style: TextStyle(
                               color: Colors.grey,
                               fontSize: 12,
