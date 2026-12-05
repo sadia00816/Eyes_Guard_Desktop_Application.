@@ -45,11 +45,11 @@ class ScanScreen extends StatelessWidget {
                           style: TextStyle(fontSize: 10),
                         ),
                       ),
-                      SizedBox(height: 35),
+                      SizedBox(height: 20),
                       Column(
                         children: [
                           Container(
-                            padding: EdgeInsets.all(10),
+                            //padding: EdgeInsets.all(10),
                             child: Row(
                               children: [
                                 Icon(Icons.dashboard, color: Colors.black87),
@@ -64,6 +64,7 @@ class ScanScreen extends StatelessWidget {
                           SizedBox(height: 10),
                           GestureDetector(
                             onTap: () {
+                              print('click');
                               Navigator.push(
                                 context,
                                 MaterialPageRoute(
@@ -72,7 +73,7 @@ class ScanScreen extends StatelessWidget {
                               );
                             },
                             child: Container(
-                              padding: EdgeInsets.all(10),
+                              //padding: EdgeInsets.all(10),
                               child: Row(
                                 children: [
                                   Icon(
@@ -81,16 +82,16 @@ class ScanScreen extends StatelessWidget {
                                   ),
                                   SizedBox(width: 5),
                                   Text(
-                                    "Eye Monitoring",
+                                    "Eye monitoring",
                                     style: TextStyle(color: Colors.black87),
                                   ),
                                 ],
                               ),
                             ),
                           ),
-                          SizedBox(height: 10),
+                          SizedBox(height: 20),
                           Container(
-                            padding: EdgeInsets.all(10),
+                            //padding: EdgeInsets.all(10),
                             child: Row(
                               children: [
                                 Icon(Icons.show_chart, color: Colors.black87),
@@ -102,7 +103,7 @@ class ScanScreen extends StatelessWidget {
                               ],
                             ),
                           ),
-                          SizedBox(height: 10),
+                          SizedBox(height: 20),
                           Container(
                             child: Row(
                               children: [
@@ -118,7 +119,7 @@ class ScanScreen extends StatelessWidget {
                               ],
                             ),
                           ),
-                          SizedBox(height: 10),
+                          SizedBox(height: 20),
                           Container(
                             child: Row(
                               children: [
@@ -134,7 +135,7 @@ class ScanScreen extends StatelessWidget {
                               ],
                             ),
                           ),
-                          SizedBox(height: 10),
+                          SizedBox(height: 20),
                           Container(
                             child: Row(
                               children: [
