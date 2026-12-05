@@ -1,9 +1,8 @@
-
 import 'package:eye_guard_app/Screen/Routes/app_routes.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 
-void main(){
+void main() {
   runApp(const MyApp());
 }
 
@@ -14,8 +13,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return GetMaterialApp(
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
-      debugShowCheckedModeBanner:false,
-      initialRoute: AppRoutes.login,
+      debugShowCheckedModeBanner: false,
+      initialRoute: AppRoutes.splash,
       getPages: AppRoutes.pages,
     );
   }
