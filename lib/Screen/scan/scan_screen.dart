@@ -103,68 +103,60 @@ class ScanScreen extends StatelessWidget {
                             ),
                           ),
                           SizedBox(height: 10),
-                          Container(
-                            child: Row(
-                              children: [
-                                Icon(
-                                  Icons.notifications_outlined,
-                                  color: Colors.black87,
-                                ),
-                                SizedBox(width: 5),
-                                Text(
-                                  "Alert Management",
-                                  style: TextStyle(color: Colors.black87),
-                                ),
-                              ],
-                            ),
+                          Row(
+                            children: [
+                              Icon(
+                                Icons.notifications_outlined,
+                                color: Colors.black87,
+                              ),
+                              SizedBox(width: 5),
+                              Text(
+                                "Alert Management",
+                                style: TextStyle(color: Colors.black87),
+                              ),
+                            ],
                           ),
                           SizedBox(height: 10),
-                          Container(
-                            child: Row(
-                              children: [
-                                Icon(
-                                  Icons.favorite_border_outlined,
-                                  color: Colors.black87,
-                                ),
-                                SizedBox(width: 5),
-                                Text(
-                                  "Recommendation",
-                                  style: TextStyle(color: Colors.black87),
-                                ),
-                              ],
-                            ),
+                          Row(
+                            children: [
+                              Icon(
+                                Icons.favorite_border_outlined,
+                                color: Colors.black87,
+                              ),
+                              SizedBox(width: 5),
+                              Text(
+                                "Recommendation",
+                                style: TextStyle(color: Colors.black87),
+                              ),
+                            ],
                           ),
                           SizedBox(height: 10),
-                          Container(
-                            child: Row(
-                              children: [
-                                Icon(
-                                  Icons.description_outlined,
-                                  color: Colors.black87,
-                                ),
-                                SizedBox(width: 5),
-                                Text(
-                                  "Report and history",
-                                  style: TextStyle(color: Colors.black87),
-                                ),
-                              ],
-                            ),
+                          Row(
+                            children: [
+                              Icon(
+                                Icons.description_outlined,
+                                color: Colors.black87,
+                              ),
+                              SizedBox(width: 5),
+                              Text(
+                                "Report and history",
+                                style: TextStyle(color: Colors.black87),
+                              ),
+                            ],
                           ),
                           SizedBox(height: 10),
-                          Container(
-                            child: Row(
-                              children: [
-                                Icon(
-                                  Icons.settings_outlined,
-                                  color: Colors.black87,
-                                ),
-                                SizedBox(width: 5),
-                                Text(
-                                  "Setting",
-                                  style: TextStyle(color: Colors.black54),
-                                ),
-                              ],
-                            ),
+                          Row(
+                            children: [
+                              Icon(
+                                Icons.settings_outlined,
+                                color: Colors.black87,
+                              ),
+                              SizedBox(width: 5),
+                              Text(
+                                "Setting",
+                                style: TextStyle(color: Colors.black54),
+                              ),
+                            ],
                           ),
                           SizedBox(height: 30),
                           Container(
@@ -323,7 +315,7 @@ class ScanScreen extends StatelessWidget {
                           "Monitor blinking and screen habits with privacy_first camera and analysis",
                         ),
                         SizedBox(height: 20),
-                        Container(
+                        SizedBox(
                           height: 350,
                           child: Row(
                             children: [

@@ -1,16 +1,15 @@
 import 'package:material_ui/material_ui.dart';
 
-
 class Dashboard extends StatelessWidget {
   Dashboard({super.key});
 
-  final Color green =  Color(0xff159B78);
-  final Color dark =  Color(0xffB4DCD1);
+  final Color green = Color(0xff159B78);
+  final Color dark = Color(0xffB4DCD1);
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor:  Color(0xffF5F7F6),
+      backgroundColor: Color(0xffF5F7F6),
 
       body: Row(
         children: [
@@ -23,24 +22,21 @@ class Dashboard extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                   Text(
+                  Text(
                     "Eye Guard",
-                    style: TextStyle(
-                      fontSize: 25,
-                      fontWeight: FontWeight.bold,
-                    ),
+                    style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
                   ),
                   const SizedBox(height: 10),
-                   Text("SCREEN WELLNESS"),
+                  Text("SCREEN WELLNESS"),
                   const SizedBox(height: 35),
 
-                  menuItem(context,Icons.dashboard, "Dashboard"),
-                  menuItem(context,Icons.remove_red_eye, "Eye Monitoring"),
-                  menuItem(context,Icons.analytics, "Eye Strain Analysis"),
-                  menuItem(context,Icons.notifications, "Alert Management"),
-                  menuItem(context,Icons.favorite, "Recommendations"),
-                  menuItem(context,Icons.history, "Reports & History"),
-                  menuItem(context,Icons.settings, "Settings"),
+                  menuItem(context, Icons.dashboard, "Dashboard"),
+                  menuItem(context, Icons.remove_red_eye, "Eye Monitoring"),
+                  menuItem(context, Icons.analytics, "Eye Strain Analysis"),
+                  menuItem(context, Icons.notifications, "Alert Management"),
+                  menuItem(context, Icons.favorite, "Recommendations"),
+                  menuItem(context, Icons.history, "Reports & History"),
+                  menuItem(context, Icons.settings, "Settings"),
 
                   const SizedBox(height: 20),
                   const Text(
@@ -51,7 +47,7 @@ class Dashboard extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 20),
-                  menuItem(context,Icons.logout, "Logout"),
+                  menuItem(context, Icons.logout, "Logout"),
                 ],
               ),
             ),
@@ -63,8 +59,7 @@ class Dashboard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Row(
-                    mainAxisAlignment:
-                        MainAxisAlignment.spaceBetween,
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       const Text(
                         "Workspace / Dashboard",
@@ -72,28 +67,21 @@ class Dashboard extends StatelessWidget {
                       ),
                       Row(
                         children: [
-                          Icon(
-                            Icons.circle,
-                            color: Colors.green,
-                            size: 10,
-                          ),
+                          Icon(Icons.circle, color: Colors.green, size: 10),
                           const SizedBox(width: 5),
                           Text("Monitoring Active"),
                           const SizedBox(width: 20),
-                           Icon(Icons.notifications),
+                          Icon(Icons.notifications),
                           const SizedBox(width: 20),
-                           Icon(Icons.person),
+                          Icon(Icons.person),
                         ],
                       ),
                     ],
                   ),
                   const SizedBox(height: 35),
-                   Text(
+                  Text(
                     "Good afternoon, Alex.",
-                    style: TextStyle(
-                      fontSize: 28,
-                      fontWeight: FontWeight.bold,
-                    ),
+                    style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
                   ),
                   const SizedBox(height: 8),
                   Text(
@@ -111,8 +99,7 @@ class Dashboard extends StatelessWidget {
                           padding: const EdgeInsets.all(20),
                           decoration: cardDecoration(),
                           child: Column(
-                            crossAxisAlignment:
-                                CrossAxisAlignment.start,
+                            crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text("CURRENT EYE STRAIN"),
                               const SizedBox(height: 20),
@@ -129,11 +116,10 @@ class Dashboard extends StatelessWidget {
                                               "24",
                                               style: TextStyle(
                                                 fontSize: 45,
-                                                fontWeight:
-                                                    FontWeight.bold,
+                                                fontWeight: FontWeight.bold,
                                               ),
                                             ),
-                                             Text("/100"),
+                                            Text("/100"),
                                           ],
                                         ),
                                       ],
@@ -142,17 +128,17 @@ class Dashboard extends StatelessWidget {
                                   Column(
                                     children: [
                                       Container(
-                                        padding:
-                                            const EdgeInsets.symmetric(
+                                        padding: const EdgeInsets.symmetric(
                                           horizontal: 10,
                                           vertical: 7,
                                         ),
                                         decoration: BoxDecoration(
                                           color: Colors.green.shade50,
-                                          borderRadius:
-                                              BorderRadius.circular(15),
+                                          borderRadius: BorderRadius.circular(
+                                            15,
+                                          ),
                                         ),
-                                        child:  Text(
+                                        child: Text(
                                           "Low Strain",
                                           style: TextStyle(
                                             color: Colors.green,
@@ -174,19 +160,18 @@ class Dashboard extends StatelessWidget {
                                             SizedBox(
                                               height: 75,
                                               width: 75,
-                                              child:
-                                                  CircularProgressIndicator(
+                                              child: CircularProgressIndicator(
                                                 value: 0.3,
                                                 strokeWidth: 7,
                                                 backgroundColor:
                                                     Colors.grey.shade300,
                                                 valueColor:
                                                     AlwaysStoppedAnimation(
-                                                  Color(0xff159B78),
-                                                ),
+                                                      Color(0xff159B78),
+                                                    ),
                                               ),
                                             ),
-                                             Icon(
+                                            Icon(
                                               Icons.remove_red_eye_outlined,
                                               size: 27,
                                               color: Color(0xff159B78),
@@ -199,14 +184,12 @@ class Dashboard extends StatelessWidget {
                                 ],
                               ),
                               const SizedBox(height: 12),
-                               Text(
+                              Text(
                                 "Your eyes are doing well.",
-                                style: TextStyle(
-                                  fontWeight: FontWeight.bold,
-                                ),
+                                style: TextStyle(fontWeight: FontWeight.bold),
                               ),
                               const SizedBox(height: 5),
-                               Text(
+                              Text(
                                 "Keep your next break on the calendar.",
                                 style: TextStyle(
                                   color: Colors.grey,
@@ -224,18 +207,15 @@ class Dashboard extends StatelessWidget {
                           height: 270,
                           padding: const EdgeInsets.all(20),
                           decoration: BoxDecoration(
-                            color:  const Color.fromARGB(255, 9, 67, 94),
+                            color: const Color.fromARGB(255, 9, 67, 94),
                             borderRadius: BorderRadius.circular(15),
                           ),
                           child: Column(
-                            crossAxisAlignment:
-                                CrossAxisAlignment.start,
+                            crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
                                 "TODAY IN FOCUS",
-                                style: TextStyle(
-                                  color: Colors.white,
-                                ),
+                                style: TextStyle(color: Colors.white),
                               ),
                               const SizedBox(height: 20),
                               Expanded(
@@ -265,8 +245,7 @@ class Dashboard extends StatelessWidget {
                                             style: TextStyle(
                                               color: Colors.white,
                                               fontSize: 23,
-                                              fontWeight:
-                                                  FontWeight.bold,
+                                              fontWeight: FontWeight.bold,
                                             ),
                                           ),
                                           const SizedBox(height: 8),
@@ -306,8 +285,7 @@ class Dashboard extends StatelessWidget {
                                             style: TextStyle(
                                               color: Colors.white,
                                               fontSize: 23,
-                                              fontWeight:
-                                                  FontWeight.bold,
+                                              fontWeight: FontWeight.bold,
                                             ),
                                           ),
                                           const SizedBox(height: 8),
@@ -346,8 +324,7 @@ class Dashboard extends StatelessWidget {
                                             style: TextStyle(
                                               color: Colors.white,
                                               fontSize: 23,
-                                              fontWeight:
-                                                  FontWeight.bold,
+                                              fontWeight: FontWeight.bold,
                                             ),
                                           ),
                                           const SizedBox(height: 8),
@@ -389,182 +366,190 @@ class Dashboard extends StatelessWidget {
                           padding: const EdgeInsets.all(20),
                           decoration: cardDecoration(),
                           child: Column(
-                            crossAxisAlignment:
-                                CrossAxisAlignment.start,
+                            crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Row(
-                                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                mainAxisAlignment:
+                                    MainAxisAlignment.spaceBetween,
                                 children: [
-                                  Text("Daily screen usage",
-                                  style:TextStyle(
-                                    fontSize: 20,
-                                   fontWeight: FontWeight.bold,
+                                  Text(
+                                    "Daily screen usage",
+                                    style: TextStyle(
+                                      fontSize: 20,
+                                      fontWeight: FontWeight.bold,
+                                    ),
                                   ),
-                                  ),
-                               Text(
+                                  Text(
                                     "Today",
                                     style: TextStyle(
                                       fontSize: 11,
-                                      color:Colors.grey,
+                                      color: Colors.grey,
                                     ),
                                   ),
                                 ],
                               ),
-                      const SizedBox(height: 8),
-                      const Text("Screen time across your working day",
-                      style: TextStyle(
-                        color: Colors.grey,
-                        fontSize: 11,
-                      ),
-                      ),
-                      const SizedBox(height: 25),
-                      Expanded(
-                        child: Row(
-                          children: [
-                            SizedBox(
-                              width: 35,
-                              height: 155,
-                              child: Column(
-                                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                                children: [
-                                  Text(
-                                    "45m",
-                                    style: TextStyle(
-                                      fontSize: 10,
-                                      color: Colors.grey,
+                              const SizedBox(height: 8),
+                              const Text(
+                                "Screen time across your working day",
+                                style: TextStyle(
+                                  color: Colors.grey,
+                                  fontSize: 11,
+                                ),
+                              ),
+                              const SizedBox(height: 25),
+                              Expanded(
+                                child: Row(
+                                  children: [
+                                    SizedBox(
+                                      width: 35,
+                                      height: 155,
+                                      child: Column(
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.spaceBetween,
+                                        children: [
+                                          Text(
+                                            "45m",
+                                            style: TextStyle(
+                                              fontSize: 10,
+                                              color: Colors.grey,
+                                            ),
+                                          ),
+                                          Text(
+                                            "30m",
+                                            style: TextStyle(
+                                              fontSize: 10,
+                                              color: Colors.grey,
+                                            ),
+                                          ),
+                                          Text(
+                                            "15m",
+                                            style: TextStyle(
+                                              fontSize: 10,
+                                              color: Colors.grey,
+                                            ),
+                                          ),
+                                          Text(
+                                            "0m",
+                                            style: TextStyle(
+                                              fontSize: 10,
+                                              color: Colors.grey,
+                                            ),
+                                          ),
+                                        ],
+                                      ),
                                     ),
-                                    ),
-                                     Text(
-                                    "30m",
-                                    style: TextStyle(
-                                      fontSize: 10,
-                                      color: Colors.grey,
-                                    ),
-                                    ),
-                                     Text(
-                                    "15m",
-                                    style: TextStyle(
-                                      fontSize: 10,
-                                      color: Colors.grey,
-                                    ),
-                                    ),
-                                     Text(
-                                    "0m",
-                                    style: TextStyle(
-                                      fontSize: 10,
-                                      color: Colors.grey,
-                                    ),
+                                    Expanded(
+                                      child: Stack(
+                                        children: [
+                                          Positioned.fill(
+                                            child: Column(
+                                              mainAxisAlignment:
+                                                  MainAxisAlignment
+                                                      .spaceBetween,
+                                              children: List.generate(
+                                                4,
+                                                (index) => Container(
+                                                  height: 1,
+                                                  color: Colors.grey.shade200,
+                                                ),
+                                              ),
+                                            ),
+                                          ),
+                                          Positioned.fill(
+                                            child: Row(
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.end,
+                                              children: [
+                                                bar(53, "09:00"),
+                                                SizedBox(width: 55),
+                                                bar(91, "10:00"),
+                                                SizedBox(width: 55),
+                                                bar(105, "11:00"),
+                                                SizedBox(width: 55),
+                                                bar(79, "12:00", active: true),
+                                                SizedBox(width: 55),
+                                                bar(120, "01:00"),
+                                                SizedBox(width: 55),
+                                                bar(91, "02:00"),
+                                                SizedBox(width: 55),
+                                                bar(78, "03:00"),
+                                                SizedBox(width: 55),
+                                              ],
+                                            ),
+                                          ),
+                                        ],
+                                      ),
                                     ),
                                   ],
-                               ),
-                             ),
-                             Expanded(child: Stack(
-                             children: [
-                              Positioned.fill(
-                                child: Column(
-                                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                                  children: List.generate(4, 
-                                  (index)=>Container(
-                                    height: 1,
-                                    color: Colors.grey.shade200,
-                                  ),
-                                  ),
                                 ),
-                                ),
-                                Positioned.fill(
-                                  child: Row(
-                                    crossAxisAlignment: CrossAxisAlignment.end,
-                                    children: [
-                                      bar(53, "09:00"),
-                                      SizedBox(width: 55),
-                                      bar(91, "10:00"),
-                                      SizedBox(width: 55),
-                                      bar(105, "11:00"),
-                                       SizedBox(width: 55),
-                                      bar(79, "12:00",active:true),
-                                       SizedBox(width: 55),
-                                      bar(120, "01:00"),
-                                       SizedBox(width: 55),
-                                      bar(91, "02:00"),
-                                       SizedBox(width: 55),
-                                      bar(78, "03:00"),
-                                       SizedBox(width: 55),
-                                    ],
-                                  ),
-                                  ),
-                                ],  
                               ),
-                             ),
                             ],
                           ),
                         ),
-                        ],
-                      ),
-                       ),
                       ),
                       const SizedBox(width: 15),
-                       Expanded(
+                      Expanded(
                         flex: 1,
                         child: Container(
                           height: 300,
                           padding: const EdgeInsets.all(20),
                           decoration: cardDecoration(),
                           child: Column(
-                            crossAxisAlignment:
-                                CrossAxisAlignment.start,
+                            crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Row(
-                                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                mainAxisAlignment:
+                                    MainAxisAlignment.spaceBetween,
                                 children: [
                                   const Text(
-                                "Monitoring is active",
-                                style: TextStyle(
-                                  fontSize: 18,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                              Stack(
-                                children: [
-                                  Icon(
-                                    Icons.videocam,
-                                    size:35,
-                                    color:Color(0xff159B78),
-                                  )
-                                ],
-                              )
+                                    "Monitoring is active",
+                                    style: TextStyle(
+                                      fontSize: 18,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                  Stack(
+                                    children: [
+                                      Icon(
+                                        Icons.videocam,
+                                        size: 35,
+                                        color: Color(0xff159B78),
+                                      ),
+                                    ],
+                                  ),
                                 ],
                               ),
                               const SizedBox(height: 10),
                               const Text(
                                 "Eyes detected - Camera connected",
-                                style: TextStyle(
-                                  color: Colors.grey,
-                                ),
+                                style: TextStyle(color: Colors.grey),
                               ),
                               const SizedBox(height: 30),
                               const Text("Next break in"),
                               const SizedBox(height: 10),
                               Row(
-                                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                mainAxisAlignment:
+                                    MainAxisAlignment.spaceBetween,
                                 children: [
                                   const Text(
-                                "06:00",
-                                style: TextStyle(
-                                  fontSize: 32,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                              ElevatedButton(onPressed: (){},
-                              style: ElevatedButton.styleFrom(
-                                backgroundColor: Color(0xffF1F5F3),
-                                foregroundColor: Color(0xff159B78),
-                                elevation: 0,
-                                shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(25),
-                                ),
-                              ),
-                               child: const Text("20-20-20 Rule"),
-                               ),
+                                    "06:00",
+                                    style: TextStyle(
+                                      fontSize: 32,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                  ElevatedButton(
+                                    onPressed: () {},
+                                    style: ElevatedButton.styleFrom(
+                                      backgroundColor: Color(0xffF1F5F3),
+                                      foregroundColor: Color(0xff159B78),
+                                      elevation: 0,
+                                      shape: RoundedRectangleBorder(
+                                        borderRadius: BorderRadius.circular(25),
+                                      ),
+                                    ),
+                                    child: const Text("20-20-20 Rule"),
+                                  ),
                                 ],
                               ),
                               SizedBox(height: 20),
@@ -581,9 +566,7 @@ class Dashboard extends StatelessWidget {
                                 ),
                               ),
                               const SizedBox(height: 15),
-                              const Center(
-                                child: Text("View Session"),
-                              ),
+                              const Center(child: Text("View Session")),
                             ],
                           ),
                         ),
@@ -597,15 +580,10 @@ class Dashboard extends StatelessWidget {
                     decoration: cardDecoration(),
                     child: Row(
                       children: [
-                        Icon(
-                          Icons.emoji_events,
-                          color: green,
-                          size: 35,
-                        ),
+                        Icon(Icons.emoji_events, color: green, size: 35),
                         const SizedBox(width: 15),
                         const Column(
-                          crossAxisAlignment:
-                              CrossAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
                               "Good habits add up.",
@@ -632,72 +610,63 @@ class Dashboard extends StatelessWidget {
       ),
     );
   }
+
   Widget menuItem(BuildContext context, IconData icon, String title) {
-  return GestureDetector(
-    onTap: () {
-      if (title == "Dashboard") {
-        Navigator.pushReplacement(
-          context,
-          MaterialPageRoute(
-            builder: (context) => Dashboard(),
-          ),
-        );
-      }
-    },
-    child: Padding(
-      padding: const EdgeInsets.symmetric(vertical: 12),
-      child: Row(
+    return GestureDetector(
+      onTap: () {
+        if (title == "Dashboard") {
+          Navigator.pushReplacement(
+            context,
+            MaterialPageRoute(builder: (context) => Dashboard()),
+          );
+        }
+      },
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 12),
+        child: Row(
+          children: [
+            Icon(icon, color: Colors.grey),
+            const SizedBox(width: 12),
+            Text(title),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget bar(double height, String time, {bool active = false}) {
+    return Expanded(
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.end,
         children: [
-          Icon(icon, color: Colors.grey),
-          const SizedBox(width: 12),
-          Text(title),
+          Expanded(
+            child: Align(
+              alignment: Alignment.bottomCenter,
+              child: Container(
+                width: 28,
+                height: height,
+                decoration: BoxDecoration(
+                  color: active
+                      ? const Color(0xffB4DCD1)
+                      : const Color(0xff159B78),
+                  borderRadius: BorderRadius.circular(5),
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(time, style: TextStyle(fontSize: 9, color: Colors.grey)),
         ],
       ),
-    ),
-  );
-}
-  
-  Widget bar(double height, String time,{bool active=false}) {
-    return Expanded(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.end,
-          children: [
-            Expanded(
-              child: Align(
-                alignment: Alignment.bottomCenter,
-                child: Container(
-                  width: 28,
-                  height: height,
-                  decoration: BoxDecoration(
-                    color:active
-                     ?const Color(0xffB4DCD1)
-                     :const Color(0xff159B78),
-                    borderRadius: BorderRadius.circular(5),
-                  ),
-                ),
-              ),
-              ),
-              const SizedBox(height:8),
-              Text(
-                time,
-                style: TextStyle(
-                  fontSize:9,
-                  color:Colors.grey,
-                ),
-                ),
-             ],
-           ),
-         );
-        }
+    );
+  }
+
   BoxDecoration cardDecoration() {
     return BoxDecoration(
       color: Colors.white,
       borderRadius: BorderRadius.circular(15),
       boxShadow: [
-        BoxShadow(
-          color: Colors.grey.withOpacity(0.1),
-          blurRadius: 5,
-        ),
+        BoxShadow(color: Colors.grey.withOpacity(0.1), blurRadius: 5),
       ],
     );
   }
