@@ -14,6 +14,9 @@ class AppRoutes {
   static const register = '/register';
   static const dashboard = '/dashboard';
   static const scanscreen = '/scan_screen';
+  // static const eyestrainanalyis = '/eye strain analysis';
+  // static const alertmanagement = '/alert management';
+  // static const reporthistory = '/report history';
 
   static final pages = [
     GetPage(name: splash, page: () => const SplashScreen()),
