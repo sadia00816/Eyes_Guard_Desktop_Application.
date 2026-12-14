@@ -263,7 +263,6 @@ class ScanScreen extends StatelessWidget {
                               ),
                             ),
                           ),
-
                           SizedBox(width: 12),
                           Expanded(
                             flex: 1,
